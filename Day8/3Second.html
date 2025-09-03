@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+
+    <!-- action mai hum server ka URL dalta hai matlab form submit ka baad kaha iski info jayegi -->
+    <form action="url_server">
+
+      <!-- Fieldset ko hum use karta hai ek form ka sare details ko group karna ka liya or in simple lang Border banana ka liya-->
+      <fieldset>
+        <!-- legend ka use karta hai fieldset ko koi heading ya information dena ka liya -->
+        <legend>IIT JEE Registration Form</legend>
+
+        <fieldset>
+          <legend>User Information</legend>
+          <!-- Full Name -->
+          <label for="fname">Full Name :</label>
+          <input
+            type="text"
+            id="fname"
+            name="fname"
+            placeholder="Write your full name"
+          />
+          <br /><br />
+
+          <!-- Email -->
+          <label for="email">Email :</label>
+          <input
+            type="email"
+            name="Email"
+            id="email"
+            placeholder="Enter your email"
+          />
+          <br /><br />
+
+          <!-- Phone Number -->
+          <label for="Phone">Phone Number :</label>
+          <input
+            type="tel"
+            name="contact"
+            id="Phone"
+            placeholder="Enter your phone number"
+          />
+          <br /><br />
+
+          <!-- Password -->
+          <label for="Pass">Password :</label>
+          <input
+            type="password"
+            name="Pass"
+            id="Pass"
+            placeholder="Enter your password"
+          />
+          <br /><br />
+        </fieldset>
+
+        <fieldset>
+            <legend>User Other Info</legend>
+          <!-- Gender -->
+          <label>Gender :</label>
+          <input type="radio" id="male" name="Gender" value="M" />
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="Gender" value="F" />
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="Gender" value="O" />
+          <label for="other">Other</label>
+          <br /><br />
+
+          <!-- DOB -->
+          <label for="date">DOB :</label>
+          <input
+            type="date"
+            name="DOB"
+            id="date"
+            min="2001-01-01"
+            max="2025-12-31"
+          />
+          <br /><br />
+
+          <!-- School -->
+          <label for="school">School Name :</label>
+          <input
+            type="text"
+            name="school"
+            id="school"
+            placeholder="Enter your school name"
+          />
+          <br /><br />
+
+          <!-- Board -->
+          <label for="board">Board :</label>
+          <select name="board" id="board">
+            <option value="" disabled selected>Select Your Board</option>
+            <option value="CBSE">CBSE</option>
+            <option value="ICSE">ICSE</option>
+            <option value="BSEB">BSEB</option>
+            <option value="Others">Others</option>
+          </select>
+          <br /><br />
+
+          <!-- Year Of Passing -->
+          <label for="year">Year Of Passing :</label>
+          <input type="number" name="year" id="year" min="2023" max="2025" />
+          <br /><br />
+
+          <!-- Exam Centre -->
+          <label for="center">Exam Center :</label>
+          <select name="Exam Centre" id="center">
+            <option value="" disabled selected>Select Exam Centre</option>
+            <option value="LKO">Lucknow</option>
+            <option value="NDLS">New Delhi</option>
+            <option value="GZB">Ghaziabad</option>
+            <option value="Bih">Bihar</option>
+            <option value="MH">Mumbai</option>
+            <option value="Goa">Goa</option>
+            <option value="Bang">Banglore</option>
+          </select>
+          <br /><br />
+
+          <button>Register</button>
+        </fieldset>
+      </fieldset>
+
+    </form>
+
+  </body>
+</html>
